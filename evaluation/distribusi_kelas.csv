@@ -1,0 +1,11 @@
+,train,val,test
+bacterial_spot,67,19,14
+early_blight,74,17,9
+healthy,66,21,13
+late_blight,74,14,11
+leaf_mold,80,17,5
+mosaic_virus,71,23,6
+septoria_spot,69,19,12
+spotted_spider_mites,60,29,11
+target_spot,73,17,10
+yellow_leaf_curl,67,24,9

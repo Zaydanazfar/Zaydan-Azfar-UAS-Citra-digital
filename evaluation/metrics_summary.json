@@ -1,0 +1,29 @@
+{
+  "val": {
+    "split": "val",
+    "precision": 0.9653911361053767,
+    "recall": 0.9774348793386194,
+    "mAP50": 0.9823530924521023,
+    "mAP50_95": 0.8535111199965353
+  },
+  "test": {
+    "split": "test",
+    "precision": 0.9597684826736543,
+    "recall": 0.9420961853332784,
+    "mAP50": 0.9878397455130127,
+    "mAP50_95": 0.8724122686993974
+  },
+  "classes": [
+    "bacterial_spot",
+    "early_blight",
+    "healthy",
+    "late_blight",
+    "leaf_mold",
+    "mosaic_virus",
+    "septoria_spot",
+    "spotted_spider_mites",
+    "target_spot",
+    "yellow_leaf_curl"
+  ],
+  "epochs_tercatat": 100
+}

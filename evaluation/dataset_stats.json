@@ -1,0 +1,25 @@
+{
+  "jumlah_gambar": 1001,
+  "lebar_rata2": 640.0,
+  "tinggi_rata2": 640.0,
+  "ukuran_terbanyak": [
+    {
+      "ukuran": "640x640",
+      "jumlah": 1001
+    }
+  ],
+  "bbox_per_gambar_rata2": 1.0,
+  "bbox_per_gambar_max": 1,
+  "luas_bbox_rata2_persen": 67.0870976361137,
+  "luas_bbox_median_persen": 69.62504,
+  "histogram_luas_bbox": {
+    "<1% (sangat kecil)": 0,
+    "1-5% (kecil)": 0,
+    "5-15% (sedang)": 0,
+    "15-40% (besar)": 47,
+    ">40% (sangat besar)": 954
+  },
+  "histogram_bbox_per_gambar": {
+    "1": 1001
+  }
+}

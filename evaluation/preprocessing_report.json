@@ -1,0 +1,60 @@
+{
+  "total_pasangan_valid": 1001,
+  "kelas": [
+    "bacterial_spot",
+    "early_blight",
+    "healthy",
+    "late_blight",
+    "leaf_mold",
+    "mosaic_virus",
+    "septoria_spot",
+    "spotted_spider_mites",
+    "target_spot",
+    "yellow_leaf_curl"
+  ],
+  "jumlah_gambar_per_split": {
+    "test": 100,
+    "train": 701,
+    "val": 200
+  },
+  "jumlah_bbox_per_kelas_per_split": {
+    "train": {
+      "bacterial_spot": 67,
+      "early_blight": 74,
+      "healthy": 66,
+      "late_blight": 74,
+      "leaf_mold": 80,
+      "mosaic_virus": 71,
+      "septoria_spot": 69,
+      "spotted_spider_mites": 60,
+      "target_spot": 73,
+      "yellow_leaf_curl": 67
+    },
+    "val": {
+      "bacterial_spot": 19,
+      "early_blight": 17,
+      "healthy": 21,
+      "leaf_mold": 17,
+      "septoria_spot": 19,
+      "spotted_spider_mites": 29,
+      "target_spot": 17,
+      "yellow_leaf_curl": 24,
+      "late_blight": 14,
+      "mosaic_virus": 23
+    },
+    "test": {
+      "bacterial_spot": 14,
+      "early_blight": 9,
+      "healthy": 13,
+      "leaf_mold": 5,
+      "late_blight": 11,
+      "mosaic_virus": 6,
+      "septoria_spot": 12,
+      "spotted_spider_mites": 11,
+      "target_spot": 10,
+      "yellow_leaf_curl": 9
+    }
+  },
+  "gambar_tanpa_bbox": 0,
+  "masalah": []
+}
